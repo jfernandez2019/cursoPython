@@ -1,0 +1,1 @@
+Primer archivo registrado utilizando with openwith open(nombre.txt,w = accion write,encoding=utf-8) as archivo:Esta linea se agrega al final de las primeras funciones
